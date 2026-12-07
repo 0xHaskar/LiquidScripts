@@ -6,4 +6,4 @@
       <img src="https://img.shields.io/github/license/0xHaskar/LiquidScripts.svg" alt="License">
 </p>
 
-A collection of scripts for LiquidBounce Script API.
+A collection of scripts for LiquidBounce [Script API](https://liquidbounce.net/docs/script-api/getting-started).
